@@ -1,0 +1,11 @@
+{
+  "run_id": "run_2",
+  "created_at": "2025-10-08T13:35:47.896874",
+  "source_pdf": "C:\\Users\\i-jayant\\AppData\\Local\\Temp\\tmpe4osv7ti.pdf",
+  "input_pdf": "runs\\run_2\\input\\tmpe4osv7ti.pdf",
+  "description": "Upload: loan-agreement",
+  "status": "completed",
+  "total_chunks": 50,
+  "processing_time": null,
+  "chunks_file": "runs\\run_2\\chunks\\chunks.json"
+}

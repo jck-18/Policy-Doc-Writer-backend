@@ -1,0 +1,104 @@
+{
+  "version": "v1",
+  "run_id": "run_12",
+  "timestamp": "2025-10-10T12:05:18.583086",
+  "edits_applied": 11,
+  "edit_suggestions": {
+    "edits": [
+      {
+        "action": "edit",
+        "chunk_id": "chunk_0003",
+        "old_content": "This Business Loan Agreement (\"Agreement\") is made and entered into as of [Date] (\"Effective Date\") by and between:\nLender: [Company Name] [Address] [City, State, ZIP Code] [Country]\nBorrower: [Compan...",
+        "new_content": "This Business Loan Agreement (\"Agreement\") is made and entered into as of 15 October 2025 (\"Effective Date\") by and between:\nLender: Crayon Finance Pty Ltd 45 Collins Street, Melbourne, VIC 3000, Australia\nBorrower: GreenTech Innovations Ltd 12 Kent Street, Sydney, NSW 2000, Australia",
+        "chunk_type": "paragraph",
+        "reasoning": "Updated the date, lender and borrower details as per user instructions."
+      },
+      {
+        "action": "edit",
+        "chunk_id": "chunk_0005",
+        "old_content": "1.1 Loan Amount: Lender agrees to loan Borrower the principal sum of [Loan Amount] (\"Loan\").",
+        "new_content": "1.1 Loan Amount: Lender agrees to loan Borrower the principal sum of AUD 250,000 (\"Loan\").",
+        "chunk_type": "clause",
+        "reasoning": "Updated the loan amount as per user instructions."
+      },
+      {
+        "action": "edit",
+        "chunk_id": "chunk_0006",
+        "old_content": "1.2 Disbursement: The Loan will be disbursed to Borrower on [Disbursement Date] via [Payment Method].",
+        "new_content": "1.2 Disbursement: The Loan will be disbursed to Borrower on 20 October 2025 via bank transfer.",
+        "chunk_type": "clause",
+        "reasoning": "Updated the disbursement date and method as per user instructions."
+      },
+      {
+        "action": "edit",
+        "chunk_id": "chunk_0008",
+        "old_content": "2.1 Interest Rate: The Loan will bear interest at an annual rate of [Interest Rate]%, calculated on the basis of a 360-day year.",
+        "new_content": "2.1 Interest Rate: The Loan will bear interest at an annual rate of 8.75%, calculated on the basis of a 360-day year.",
+        "chunk_type": "clause",
+        "reasoning": "Updated the interest rate as per user instructions."
+      },
+      {
+        "action": "edit",
+        "chunk_id": "chunk_0009",
+        "old_content": "2.2 Repayment Schedule: Borrower will repay the Loan in [Number] instalments of [Instalment Amount] each, starting on\n[First Payment Date] and thereafter on the [Day] of each month.",
+        "new_content": "2.2 Repayment Schedule: Borrower will repay the Loan in 12 equal monthly instalments of AUD 22,000 each, starting on 20 November 2025, with payments due on the 20th of each month.",
+        "chunk_type": "clause",
+        "reasoning": "Updated the repayment schedule as per user instructions."
+      },
+      {
+        "action": "add",
+        "chunk_id": "chunk_0010a",
+        "old_content": null,
+        "new_content": "2.4 Early Settlement: If Borrower settles the Loan in full within six months, they receive a 2% discount on remaining interest.",
+        "chunk_type": "clause",
+        "reasoning": "Added a new clause about early settlement as per user instructions."
+      },
+      {
+        "action": "edit",
+        "chunk_id": "chunk_0012",
+        "old_content": "2.4 Late Payments: If Borrower fails to make any payment within [Number] days of its due date, Borrower will pay a late fee\nof [Late Fee Amount] or [Late Fee Percentage]% of the overdue amount, whiche...",
+        "new_content": "2.5 Late Payments: If Borrower fails to make any payment within 5 days of its due date, Borrower will pay a late fee of 2% of the overdue amount.",
+        "chunk_type": "clause",
+        "reasoning": "Updated the late payment clause as per user instructions."
+      },
+      {
+        "action": "edit",
+        "chunk_id": "chunk_0014",
+        "old_content": "3.1 Purpose: Borrower shall use the Loan proceeds solely for [Purpose of the Loan], as detailed in Exhibit A attached hereto.",
+        "new_content": "3.1 Purpose: Borrower shall use the Loan proceeds solely for purchasing manufacturing equipment, as detailed in Exhibit A attached hereto.",
+        "chunk_type": "clause",
+        "reasoning": "Updated the purpose of the loan as per user instructions."
+      },
+      {
+        "action": "delete",
+        "chunk_id": "chunk_0045",
+        "old_content": "10.9 Force Majeure: Neither Party shall be liable for any delay or failure to perform its obligations under this Agreement due\nto causes beyond its reasonable control, including acts of God, natural d...",
+        "new_content": null,
+        "chunk_type": "clause",
+        "reasoning": "Removed the Force Majeure clause as per user instructions."
+      },
+      {
+        "action": "edit",
+        "chunk_id": "chunk_0046",
+        "old_content": "Lender:\n[Name] [Title] [Company Name]\nBorrower:\n[Name] [Title] [Company Name]",
+        "new_content": "Lender:\nJohn Smith CFO Crayon Finance Pty Ltd\nBorrower:\nEmily Roberts Managing Director GreenTech Innovations Ltd",
+        "chunk_type": "signature_block",
+        "reasoning": "Updated the signatory details as per user instructions."
+      },
+      {
+        "action": "edit",
+        "chunk_id": "chunk_0048",
+        "old_content": "Signatory: [empty member name]\nSignatory: [empty member name]\nEmail of signatory: [empty member email]\nEmail of signatory: [empty member email]\nTimestamp: [empty signing timestamp]\nTimestamp: [empty s...",
+        "new_content": "Signatory: John Smith\nSignatory: Emily Roberts\nEmail of signatory: [empty member email]\nEmail of signatory: [empty member email]\nTimestamp: 15 October 2025\nTimestamp: 15 October 2025",
+        "chunk_type": "table",
+        "reasoning": "Updated the signatory names and timestamps as per user instructions."
+      }
+    ],
+    "summary": "The edits made to the document include updating the effective date, lender and borrower details, loan amount, disbursement details, interest rate, repayment schedule, late payment clause, and purpose of the loan. A new clause about early settlement was added. The Force Majeure clause was removed. The signatory details and timestamps were updated."
+  },
+  "files_created": {
+    "full_chunks": "runs\\run_12\\versions\\v1\\chunks.json",
+    "stripped_chunks": "runs\\run_12\\versions\\v1\\chunks_stripped.json"
+  },
+  "instruction_md": "runs\\run_12\\instructions\\instruction_20251010_120412_v1_tmpod0qo88q.md"
+}

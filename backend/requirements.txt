@@ -1,5 +1,21 @@
+    # Core PDF processing
 PyMuPDF>=1.23.0
 pillow>=9.0.0
 python-docx>=0.8.11
 reportlab>=3.6.0
 openai>=1.0.0
+
+# FastAPI and web framework
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+
+# PDF generation libraries (optional, for HTML to PDF)
+xhtml2pdf>=0.2.5
+pdfkit>=1.0.0
+weasyprint>=60.0
+
+# Additional utilities
+pydantic>=2.0.0
+python-jose[cryptography]>=3.3.0
+passlib[bcrypt]>=1.7.4

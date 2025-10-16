@@ -500,7 +500,7 @@ class HTMLPDFAssembler:
         print("PDF generated using WeasyPrint")
     
     def _generate_simple_pdf(self, html_content: str, output_path: str):
-        """Generate PDF using ReportLab with simple HTML parsing"""
+        """Generate PDF using ReportLab with clean HTML parsing"""
         from reportlab.lib.pagesizes import letter
         from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer
         from reportlab.lib.styles import getSampleStyleSheet, ParagraphStyle
@@ -535,27 +535,36 @@ class HTMLPDFAssembler:
             spaceAfter=6
         )
         
-        # Simple HTML parsing
-        lines = html_content.split('\n')
+        # Extract only the body content, skip all HTML/CSS
+        body_start = html_content.find('<body>')
+        body_end = html_content.find('</body>')
+        
+        if body_start != -1 and body_end != -1:
+            body_content = html_content[body_start + 6:body_end]
+        else:
+            body_content = html_content
+        
+        # Remove all HTML tags and CSS classes
+        clean_content = re.sub(r'<[^>]+>', '', body_content)
+        clean_content = clean_content.replace('&nbsp;', ' ')
+        clean_content = clean_content.replace('&amp;', '&')
+        clean_content = clean_content.replace('&lt;', '<')
+        clean_content = clean_content.replace('&gt;', '>')
+        
+        # Split into lines and process
+        lines = clean_content.split('\n')
         for line in lines:
             line = line.strip()
-            if not line or line.startswith('<!') or line.startswith('<html') or line.startswith('<head') or line.startswith('<body') or line.startswith('<div') or line.startswith('</'):
-                continue
-            
-            # Remove HTML tags
-            clean_line = re.sub(r'<[^>]+>', '', line)
-            clean_line = clean_line.replace('&nbsp;', ' ')
-            
-            if not clean_line.strip():
+            if not line:
                 continue
             
             # Determine style based on content
-            if 'BUSINESS LOAN AGREEMENT' in clean_line.upper() or 'LOAN AGREEMENT' in clean_line.upper():
-                story.append(Paragraph(clean_line, title_style))
-            elif clean_line.isupper() and len(clean_line) < 50:
-                story.append(Paragraph(clean_line, header_style))
+            if 'BUSINESS LOAN AGREEMENT' in line.upper() or 'LOAN AGREEMENT' in line.upper():
+                story.append(Paragraph(line, title_style))
+            elif line.isupper() and len(line) < 50:
+                story.append(Paragraph(line, header_style))
             else:
-                story.append(Paragraph(clean_line, normal_style))
+                story.append(Paragraph(line, normal_style))
             
             story.append(Spacer(1, 6))
         

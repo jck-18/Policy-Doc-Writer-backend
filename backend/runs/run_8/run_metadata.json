@@ -1,0 +1,11 @@
+{
+  "run_id": "run_8",
+  "created_at": "2025-10-08T16:41:09.632146",
+  "source_pdf": "C:\\Users\\i-jayant\\AppData\\Local\\Temp\\tmp85g5y506.pdf",
+  "input_pdf": "runs\\run_8\\input\\tmp85g5y506.pdf",
+  "description": "Upload: loan-agreement",
+  "status": "completed",
+  "total_chunks": 50,
+  "processing_time": null,
+  "chunks_file": "runs\\run_8\\chunks\\chunks.json"
+}

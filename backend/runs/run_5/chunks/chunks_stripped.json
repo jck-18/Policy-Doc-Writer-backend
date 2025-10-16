@@ -1,0 +1,266 @@
+{
+  "document_id": "tmplt8mbk8k",
+  "total_chunks": 51,
+  "chunks": [
+    {
+      "id": "chunk_0000",
+      "content": "Like this template? Generate more in Juro’s intelligent contract editor - click here to get started today (https://juro.com/get-\ndemo).",
+      "chunk_type": "paragraph"
+    },
+    {
+      "id": "chunk_0001",
+      "content": "Disclaimer: Our templates are for general information only. You should not rely on them, and Juro is not liable for any\nreliance on them. The templates might contain errors, including unlawful provisions and might create risks and liabilities if\nused. The templates are not legal advice, nor a substitute for it. By accessing any template, you accept these terms and\nagree that any use is at your own risk. Some of these templates were created using generative AI with human-assisted\nprompts.",
+      "chunk_type": "paragraph"
+    },
+    {
+      "id": "chunk_0002",
+      "content": "Business Loan Agreement Template",
+      "chunk_type": "header"
+    },
+    {
+      "id": "chunk_0003",
+      "content": "This Business Loan Agreement (\"Agreement\") is made and entered into as of [Date] (\"Effective Date\") by and between:\nLender: [Company Name] [Address] [City, State, ZIP Code] [Country]\nBorrower: [Company Name] [Address] [City, State, ZIP Code] [Country]\nLender and Borrower are collectively referred to as the \"Parties\" and individually as a \"Party.\"",
+      "chunk_type": "paragraph"
+    },
+    {
+      "id": "chunk_0004",
+      "content": "1. Loan Amount and Disbursement",
+      "chunk_type": "header"
+    },
+    {
+      "id": "chunk_0005",
+      "content": "1.1 Loan Amount: Lender agrees to loan Borrower the principal sum of [Loan Amount] (\"Loan\").",
+      "chunk_type": "clause"
+    },
+    {
+      "id": "chunk_0006",
+      "content": "1.2 Disbursement: The Loan will be disbursed to Borrower on [Disbursement Date] via [Payment Method].",
+      "chunk_type": "clause"
+    },
+    {
+      "id": "chunk_0007",
+      "content": "2. Interest Rate and Repayment",
+      "chunk_type": "header"
+    },
+    {
+      "id": "chunk_0008",
+      "content": "2.1 Interest Rate: The Loan will bear interest at an annual rate of [Interest Rate]%, calculated on the basis of a 360-day year.",
+      "chunk_type": "clause"
+    },
+    {
+      "id": "chunk_0009",
+      "content": "2.2 Repayment Schedule: Borrower will repay the Loan in [Number] instalments of [Instalment Amount] each, starting on\n[First Payment Date] and thereafter on the [Day] of each month.",
+      "chunk_type": "clause"
+    },
+    {
+      "id": "chunk_0010",
+      "content": "2.3 Prepayment: Borrower may prepay the Loan, in whole or in part, at any time without penalty, provided that any partial\nprepayments shall first be applied to accrued interest and then to the principal.",
+      "chunk_type": "clause"
+    },
+    {
+      "id": "chunk_0011",
+      "content": "2.4 Late Payments: If Borrower fails to make any payment within [Number] days of its due date, Borrower will pay a late fee\nof [Late Fee Amount] or [Late Fee Percentage]% of the overdue amount, whichever is greater.",
+      "chunk_type": "clause"
+    },
+    {
+      "id": "chunk_0012",
+      "content": "2.5 Acceleration: In the event of an uncured default, Lender may declare the entire unpaid principal and accrued interest\nimmediately due and payable.",
+      "chunk_type": "clause"
+    },
+    {
+      "id": "chunk_0013",
+      "content": "3. Use of Loan Proceeds",
+      "chunk_type": "header"
+    },
+    {
+      "id": "chunk_0014",
+      "content": "3.1 Purpose: Borrower shall use the Loan proceeds solely for [Purpose of the Loan], as detailed in Exhibit A attached hereto.",
+      "chunk_type": "clause"
+    },
+    {
+      "id": "chunk_0015",
+      "content": "3.2 Prohibited Uses: Borrower shall not use the Loan proceeds for any illegal activities, speculative investments, or any other\npurposes not expressly permitted by this Agreement.",
+      "chunk_type": "clause"
+    },
+    {
+      "id": "chunk_0016",
+      "content": "4. Representations and Warranties",
+      "chunk_type": "header"
+    },
+    {
+      "id": "chunk_0017",
+      "content": "4.1 Borrower’s Representations: Borrower represents and warrants that: (a) It is duly organised, validly existing, and in good",
+      "chunk_type": "clause"
+    },
+    {
+      "id": "chunk_0018",
+      "content": "standing under the laws of [Jurisdiction]. (b) It has the power and authority to enter into and perform its obligations under this Agreement. (c) This Agreement constitutes a legal, valid, and binding obligation of Borrower, enforceable in accordance with its terms. (d) The execution, delivery, and performance of this Agreement by Borrower do not and will not violate any provision of its organisational documents, any applicable law, or any agreement or instrument to which it is a party. (e) All financial statements and information provided to Lender are true, correct, and complete in all material respects and fairly present the financial condition of Borrower as of their respective dates. (f) There are no actions, suits, or proceedings pending or, to Borrower’s knowledge, threatened against or affecting Borrower that could materially and adversely affect its ability to perform its obligations under this Agreement.",
+      "chunk_type": "clause"
+    },
+    {
+      "id": "chunk_0019",
+      "content": "5. Covenants",
+      "chunk_type": "header"
+    },
+    {
+      "id": "chunk_0020",
+      "content": "5.1 Affirmative Covenants: Borrower agrees to: (a) Maintain its corporate existence and comply with all applicable laws and regulations. (b) Use the Loan proceeds solely for the purposes set forth in Section 3.1 and Exhibit A. (c) Maintain adequate insurance coverage for its business and assets. (d) Provide Lender with financial statements, including balance sheets, income statements, and cash flow statements, within [Number] days of the end of each fiscal quarter and fiscal year. (e) Permit Lender or its representatives to inspect Borrower’s books and records upon reasonable notice and during regular business hours. (f) Promptly notify Lender of any Event of Default or any event that could reasonably be expected to become an Event of Default.",
+      "chunk_type": "clause"
+    },
+    {
+      "id": "chunk_0021",
+      "content": "5.2 Negative Covenants: Borrower agrees not to: (a) Incur any additional indebtedness, except for trade credit incurred in the ordinary course of business and other indebtedness consented to by Lender in writing. (b) Create, assume, or permit to exist any lien or security interest on any of its assets, except for liens in favour of Lender and other liens consented to by Lender in writing. (c) Make any material changes to its business operations or organisational structure without Lender’s prior written consent. (d) Merge with or into, or consolidate with, any other entity, or sell, lease, or otherwise dispose of all or substantially all of its assets without Lender’s prior written consent.",
+      "chunk_type": "clause"
+    },
+    {
+      "id": "chunk_0022",
+      "content": "6. Events of Default",
+      "chunk_type": "header"
+    },
+    {
+      "id": "chunk_0023",
+      "content": "6.1 Definition: An \"Event of Default\" occurs if: (a) Borrower fails to make any payment when due under this Agreement. (b) Borrower breaches any representation, warranty, or covenant contained in this Agreement and such breach is not cured within [Number] days after notice from Lender. (c) Borrower becomes insolvent, files for bankruptcy, or makes a general assignment for the benefit of creditors. (d) Any judgment or order for the payment of money in excess of [Threshold Amount] is rendered against Borrower and remains unsatisfied or unstayed for a period of [Number] days. (e) Any material adverse change occurs in Borrower’s financial condition, operations, or business prospects.",
+      "chunk_type": "clause"
+    },
+    {
+      "id": "chunk_0024",
+      "content": "6.2 Remedies: Upon the occurrence of an Event of Default, Lender may: (a) Declare the entire unpaid principal and accrued interest immediately due and payable. (b) Terminate any commitments to lend additional funds to Borrower. (c) Exercise all rights and remedies available under applicable law, including the right to foreclose on any collateral securing the Loan. (d) Offset any amounts Borrower owes to Lender against any amounts Lender owes to Borrower.",
+      "chunk_type": "clause"
+    },
+    {
+      "id": "chunk_0025",
+      "content": "7. Liability",
+      "chunk_type": "header"
+    },
+    {
+      "id": "chunk_0026",
+      "content": "7.1 Indemnification: Borrower agrees to indemnify, defend, and hold Lender and its officers, directors, employees, agents, and affiliates harmless from and against any and all claims, liabilities, damages, losses, costs, and expenses (including reasonable attorneys’ fees) arising out of or related to: (a) Borrower’s breach of any representation, warranty, or covenant contained in this Agreement. (b) Borrower’s use of the Loan proceeds. (c) Any negligence or wilful misconduct by Borrower or its officers, directors, employees, or agents.",
+      "chunk_type": "clause"
+    },
+    {
+      "id": "chunk_0027",
+      "content": "7.2 Limitation of Liability: Lender’s liability under this Agreement is limited to the amount of the Loan. In no event shall Lender\nbe liable for any indirect, incidental, consequential, special, or punitive damages, including loss of profits or business\nopportunities.",
+      "chunk_type": "clause"
+    },
+    {
+      "id": "chunk_0028",
+      "content": "8. Data Privacy",
+      "chunk_type": "header"
+    },
+    {
+      "id": "chunk_0029",
+      "content": "8.1 Compliance: The Parties agree to comply with all applicable data privacy laws and regulations, including but not limited\nto the General Data Protection Regulation (GDPR) and relevant data protection laws in New York, Delaware, and England &\nWales.",
+      "chunk_type": "clause"
+    },
+    {
+      "id": "chunk_0030",
+      "content": "8.2 Confidentiality: Both Parties agree to keep all non-public information received from the other Party confidential and to use\nsuch information only for purposes related to this Agreement. Confidential information does not include information that: (a)\nIs or becomes publicly available through no breach of this Agreement. (b) Is received from a third party without breach of any\nobligation of confidentiality. (c) Is independently developed by the receiving Party without use of or reference to the\ndisclosing Party’s confidential information.",
+      "chunk_type": "clause"
+    },
+    {
+      "id": "chunk_0031",
+      "content": "(a)\nIs or becomes publicly available through no breach of this Agreement. (b) Is received from a third party without breach of any\nobligation of confidentiality. (c) Is independently developed by the receiving Party without use of or reference to the\ndisclosing Party’s confidential information.",
+      "chunk_type": "list"
+    },
+    {
+      "id": "chunk_0032",
+      "content": "8.3 Data Protection: Each Party shall implement appropriate technical and organisational measures to protect personal data\nagainst unauthorised or unlawful processing and against accidental loss, destruction, or damage. Each Party shall promptly\nnotify the other of any data breaches involving the other Party’s personal data.",
+      "chunk_type": "clause"
+    },
+    {
+      "id": "chunk_0033",
+      "content": "9. Governing Law and Dispute Resolution",
+      "chunk_type": "header"
+    },
+    {
+      "id": "chunk_0034",
+      "content": "9.1 Governing Law: This Agreement shall be governed by and construed in accordance with the laws of [New\nYork/Delaware/England & Wales], without regard to its conflict of laws principles.",
+      "chunk_type": "clause"
+    },
+    {
+      "id": "chunk_0035",
+      "content": "9.2 Dispute Resolution: Any dispute arising out of or in connection with this Agreement shall be resolved through\n[negotiation/mediation/arbitration] in [Jurisdiction]. If the dispute cannot be resolved through\n[negotiation/mediation/arbitration], the Parties agree to submit to the exclusive jurisdiction of the courts of [New\nYork/Delaware/England & Wales].",
+      "chunk_type": "clause"
+    },
+    {
+      "id": "chunk_0036",
+      "content": "10. Miscellaneous",
+      "chunk_type": "header"
+    },
+    {
+      "id": "chunk_0037",
+      "content": "10.1 Entire Agreement: This Agreement constitutes the entire agreement between the Parties and supersedes all prior\nagreements or understandings, whether written or oral, relating to the subject matter of this Agreement.",
+      "chunk_type": "clause"
+    },
+    {
+      "id": "chunk_0038",
+      "content": "10.2 Amendments: Any amendments to this Agreement must be in writing and signed by both Parties. No waiver of any term\nor condition of this Agreement shall be effective unless in writing and signed by the Party against whom enforcement is\nsought.",
+      "chunk_type": "clause"
+    },
+    {
+      "id": "chunk_0039",
+      "content": "10.3 Severability: If any provision of this Agreement is found to be invalid or unenforceable, the remaining provisions shall\ncontinue in full force and effect. The Parties agree to negotiate in good faith to replace any invalid or unenforceable provision\nwith a valid and enforceable provision that achieves the intended economic effect.",
+      "chunk_type": "clause"
+    },
+    {
+      "id": "chunk_0040",
+      "content": "10.4 Notices: All notices required or permitted under this Agreement shall be in writing and sent to the addresses specified\nabove. Notices shall be deemed given when delivered personally, sent by certified or registered mail (return receipt\nrequested), or delivered by a recognised courier service.",
+      "chunk_type": "clause"
+    },
+    {
+      "id": "chunk_0041",
+      "content": "10.5 Assignment: Borrower may not assign or transfer any of its rights or obligations under this Agreement without Lender’s\nprior written consent. Lender may assign its rights and obligations under this Agreement without Borrower’s consent.",
+      "chunk_type": "clause"
+    },
+    {
+      "id": "chunk_0042",
+      "content": "10.6 Successors and Assigns: This Agreement shall be binding upon and inure to the benefit of the Parties and their\nrespective successors and permitted assigns.",
+      "chunk_type": "clause"
+    },
+    {
+      "id": "chunk_0043",
+      "content": "10.7 Counterparts: This Agreement may be executed in counterparts, each of which shall be deemed an original and all of\nwhich together shall constitute one and the same instrument.",
+      "chunk_type": "clause"
+    },
+    {
+      "id": "chunk_0044",
+      "content": "10.8 No Third-Party Beneficiaries: This Agreement is for the sole benefit of the Parties and their respective successors and\npermitted assigns and does not confer any rights or remedies upon any other person or entity.",
+      "chunk_type": "clause"
+    },
+    {
+      "id": "chunk_0045",
+      "content": "10.9 Force Majeure: Neither Party shall be liable for any delay or failure to perform its obligations under this Agreement due\nto causes beyond its reasonable control, including acts of God, natural disasters, war, terrorism, labor disputes, or\ngovernmental actions. The affected Party shall promptly notify the other Party of the occurrence of a force majeure event and\nshall use reasonable efforts to resume performance as soon as practicable.",
+      "chunk_type": "clause"
+    },
+    {
+      "id": "chunk_0046",
+      "content": "IN WITNESS WHEREOF, the Parties have executed this Agreement as of the Effective Date.",
+      "chunk_type": "paragraph"
+    },
+    {
+      "id": "chunk_0047",
+      "content": "Lender:\n[Name] [Title] [Company Name]\nBorrower:\n[Name] [Title] [Company Name]",
+      "chunk_type": "signature_block"
+    },
+    {
+      "id": "chunk_0048",
+      "content": "Juro Online Limited\nBusiness Loan Agreement template",
+      "chunk_type": "header"
+    },
+    {
+      "id": "chunk_0049",
+      "content": "x\nx",
+      "chunk_type": "signature_block"
+    },
+    {
+      "id": "chunk_0050",
+      "content": "Signatory: [empty member name]\nSignatory: [empty member name]\nEmail of signatory: [empty member email]\nEmail of signatory: [empty member email]\nTimestamp: [empty signing timestamp]\nTimestamp: [empty signing timestamp]",
+      "chunk_type": "table"
+    }
+  ],
+  "metadata": {
+    "description": "Stripped version for LLM editing - contains only id, content, and chunk_type",
+    "created_at": "2025-10-08 15:04:53.712291",
+    "original_chunks_file": "chunks.json"
+  }
+}

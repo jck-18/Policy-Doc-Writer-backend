@@ -1,0 +1,2016 @@
+{
+  "document_id": "tmp533zgjf_",
+  "total_pages": 4,
+  "chunks": [
+    {
+      "id": "chunk_0000",
+      "content": "Like this template? Generate more in Juro’s intelligent contract editor - click here to get started today (https://juro.com/get-\ndemo).",
+      "chunk_type": "paragraph",
+      "page_number": 0,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 85.49542999267578,
+        "width": 480.53979110717773,
+        "height": 9.970901489257812
+      },
+      "formatting": {
+        "avg_font_size": 8.92500114440918,
+        "max_font_size": 8.92500114440918,
+        "min_font_size": 8.92500114440918,
+        "is_bold": false,
+        "is_italic": true,
+        "font_families": [
+          "LiberationSans-Italic"
+        ]
+      },
+      "hierarchy_level": 3,
+      "parent_id": null,
+      "children_ids": [],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This is a promotional statement and call to action, forming a complete thought.",
+        "content_length": 135,
+        "word_count": 19
+      }
+    },
+    {
+      "id": "chunk_0001",
+      "content": "Disclaimer: Our templates are for general information only. You should not rely on them, and Juro is not liable for any\nreliance on them. The templates might contain errors, including unlawful provisions and might create risks and liabilities if\nused. The templates are not legal advice, nor a substitute for it. By accessing any template, you accept these terms and\nagree that any use is at your own risk. Some of these templates were created using generative AI with human-assisted\nprompts.",
+      "chunk_type": "paragraph",
+      "page_number": 0,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 154.98294067382812,
+        "width": 474.77904891967773,
+        "height": 9.97088623046875
+      },
+      "formatting": {
+        "avg_font_size": 8.92500114440918,
+        "max_font_size": 8.92500114440918,
+        "min_font_size": 8.92500114440918,
+        "is_bold": false,
+        "is_italic": true,
+        "font_families": [
+          "LiberationSans-Italic"
+        ]
+      },
+      "hierarchy_level": 3,
+      "parent_id": null,
+      "children_ids": [],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This is a complete disclaimer paragraph, providing legal warnings and terms of use.",
+        "content_length": 492,
+        "word_count": 81
+      }
+    },
+    {
+      "id": "chunk_0002",
+      "content": "Business Loan Agreement Template",
+      "chunk_type": "header",
+      "page_number": 0,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 211.41165161132812,
+        "width": 328.3877830505371,
+        "height": 21.3662109375
+      },
+      "formatting": {
+        "avg_font_size": 19.125001907348633,
+        "max_font_size": 19.125001907348633,
+        "min_font_size": 19.125001907348633,
+        "is_bold": true,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans-Bold"
+        ]
+      },
+      "hierarchy_level": 0,
+      "parent_id": null,
+      "children_ids": [
+        "chunk_0003",
+        "chunk_0005",
+        "chunk_0004",
+        "chunk_0006",
+        "chunk_0009",
+        "chunk_0015",
+        "chunk_0018"
+      ],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This is the document title, serving as a header for the agreement.",
+        "content_length": 32,
+        "word_count": 4
+      }
+    },
+    {
+      "id": "chunk_0003",
+      "content": "This Business Loan Agreement (\"Agreement\") is made and entered into as of [Date] (\"Effective Date\") by and between:\nLender: [Company Name] [Address] [City, State, ZIP Code] [Country]\nBorrower: [Company Name] [Address] [City, State, ZIP Code] [Country]\nLender and Borrower are collectively referred to as the \"Parties\" and individually as a \"Party.\"",
+      "chunk_type": "paragraph",
+      "page_number": 0,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 241.0454559326172,
+        "width": 468.92004013061523,
+        "height": 9.97088623046875
+      },
+      "formatting": {
+        "avg_font_size": 8.92500114440918,
+        "max_font_size": 8.92500114440918,
+        "min_font_size": 8.92500114440918,
+        "is_bold": false,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans"
+        ]
+      },
+      "hierarchy_level": 3,
+      "parent_id": "chunk_0002",
+      "children_ids": [],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This is the introductory paragraph identifying the parties and the effective date.",
+        "content_length": 348,
+        "word_count": 51
+      }
+    },
+    {
+      "id": "chunk_0004",
+      "content": "Lender: [Company Name] [Address] [City, State, ZIP Code] [Country]\nBorrower: [Company Name] [Address] [City, State, ZIP Code] [Country]",
+      "chunk_type": "contact_info",
+      "page_number": 0,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 264.6329650878906,
+        "width": 271.50426864624023,
+        "height": 9.97088623046875
+      },
+      "formatting": {
+        "avg_font_size": 8.92500114440918,
+        "max_font_size": 8.92500114440918,
+        "min_font_size": 8.92500114440918,
+        "is_bold": false,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans"
+        ]
+      },
+      "hierarchy_level": 3,
+      "parent_id": "chunk_0002",
+      "children_ids": [],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This section provides the contact information for both lender and borrower.",
+        "content_length": 135,
+        "word_count": 18
+      }
+    },
+    {
+      "id": "chunk_0005",
+      "content": "as of [Date] (\"Effective Date\")",
+      "chunk_type": "date",
+      "page_number": 0,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 241.0454559326172,
+        "width": 468.92004013061523,
+        "height": 9.97088623046875
+      },
+      "formatting": {
+        "avg_font_size": 8.92500114440918,
+        "max_font_size": 8.92500114440918,
+        "min_font_size": 8.92500114440918,
+        "is_bold": false,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans"
+        ]
+      },
+      "hierarchy_level": 3,
+      "parent_id": "chunk_0002",
+      "children_ids": [],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This specifies the effective date of the agreement.",
+        "content_length": 31,
+        "word_count": 5
+      }
+    },
+    {
+      "id": "chunk_0006",
+      "content": "1. Loan Amount and Disbursement",
+      "chunk_type": "header",
+      "page_number": 0,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 338.5493469238281,
+        "width": 252.7592430114746,
+        "height": 17.09295654296875
+      },
+      "formatting": {
+        "avg_font_size": 15.30000114440918,
+        "max_font_size": 15.30000114440918,
+        "min_font_size": 15.30000114440918,
+        "is_bold": true,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans-Bold"
+        ]
+      },
+      "hierarchy_level": 1,
+      "parent_id": "chunk_0002",
+      "children_ids": [
+        "chunk_0007",
+        "chunk_0008"
+      ],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This is a section header introducing the loan amount and disbursement terms.",
+        "content_length": 31,
+        "word_count": 5
+      }
+    },
+    {
+      "id": "chunk_0007",
+      "content": "1.1 Loan Amount: Lender agrees to loan Borrower the principal sum of 50000 (\"Loan\").",
+      "chunk_type": "clause",
+      "page_number": 0,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 364.0829772949219,
+        "width": 374.96435165405273,
+        "height": 9.97088623046875
+      },
+      "formatting": {
+        "avg_font_size": 8.92500114440918,
+        "max_font_size": 8.92500114440918,
+        "min_font_size": 8.92500114440918,
+        "is_bold": false,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans"
+        ]
+      },
+      "hierarchy_level": 3,
+      "parent_id": "chunk_0006",
+      "children_ids": [],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This is a specific legal clause defining the loan amount.",
+        "content_length": 92,
+        "word_count": 15,
+        "edited": true,
+        "edited_at": "2025-10-08T17:01:52.749753"
+      }
+    },
+    {
+      "id": "chunk_0008",
+      "content": "1.2 Disbursement: The Loan will be disbursed to Borrower on [Disbursement Date] via [Payment Method].",
+      "chunk_type": "clause",
+      "page_number": 0,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 388.3079528808594,
+        "width": 417.00732040405273,
+        "height": 9.97088623046875
+      },
+      "formatting": {
+        "avg_font_size": 8.92500114440918,
+        "max_font_size": 8.92500114440918,
+        "min_font_size": 8.92500114440918,
+        "is_bold": false,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans"
+        ]
+      },
+      "hierarchy_level": 3,
+      "parent_id": "chunk_0006",
+      "children_ids": [],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This clause details the disbursement terms for the loan.",
+        "content_length": 101,
+        "word_count": 15
+      }
+    },
+    {
+      "id": "chunk_0009",
+      "content": "2. Interest Rate and Repayment",
+      "chunk_type": "header",
+      "page_number": 0,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 413.77435302734375,
+        "width": 227.86291122436523,
+        "height": 17.09295654296875
+      },
+      "formatting": {
+        "avg_font_size": 15.30000114440918,
+        "max_font_size": 15.30000114440918,
+        "min_font_size": 15.30000114440918,
+        "is_bold": true,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans-Bold"
+        ]
+      },
+      "hierarchy_level": 1,
+      "parent_id": "chunk_0002",
+      "children_ids": [
+        "chunk_0010",
+        "chunk_0011",
+        "chunk_0012",
+        "chunk_0013",
+        "chunk_0014"
+      ],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This is a section header introducing interest rate and repayment terms.",
+        "content_length": 30,
+        "word_count": 5
+      }
+    },
+    {
+      "id": "chunk_0010",
+      "content": "2.1 Interest Rate: The Loan will bear interest at an annual rate of [Interest Rate]%, calculated on the basis of a 360-day year.",
+      "chunk_type": "clause",
+      "page_number": 0,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 439.3079833984375,
+        "width": 491.0072593688965,
+        "height": 9.97088623046875
+      },
+      "formatting": {
+        "avg_font_size": 8.92500114440918,
+        "max_font_size": 8.92500114440918,
+        "min_font_size": 8.92500114440918,
+        "is_bold": false,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans"
+        ]
+      },
+      "hierarchy_level": 3,
+      "parent_id": "chunk_0009",
+      "children_ids": [],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This clause specifies the interest rate and calculation method.",
+        "content_length": 128,
+        "word_count": 23
+      }
+    },
+    {
+      "id": "chunk_0011",
+      "content": "2.2 Repayment Schedule: Borrower will repay the Loan in [Number] instalments of [Instalment Amount] each, starting on\n[First Payment Date] and thereafter on the [Day] of each month.",
+      "chunk_type": "clause",
+      "page_number": 0,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 463.532958984375,
+        "width": 476.751277923584,
+        "height": 9.97088623046875
+      },
+      "formatting": {
+        "avg_font_size": 8.92500114440918,
+        "max_font_size": 8.92500114440918,
+        "min_font_size": 8.92500114440918,
+        "is_bold": false,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans"
+        ]
+      },
+      "hierarchy_level": 3,
+      "parent_id": "chunk_0009",
+      "children_ids": [],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This clause details the repayment schedule for the loan.",
+        "content_length": 181,
+        "word_count": 28
+      }
+    },
+    {
+      "id": "chunk_0012",
+      "content": "2.3 Prepayment: Borrower may prepay the Loan, in whole or in part, at any time without penalty, provided that any partial\nprepayments shall first be applied to accrued interest and then to the principal.",
+      "chunk_type": "clause",
+      "page_number": 0,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 503.0579833984375,
+        "width": 478.5741539001465,
+        "height": 9.97088623046875
+      },
+      "formatting": {
+        "avg_font_size": 8.92500114440918,
+        "max_font_size": 8.92500114440918,
+        "min_font_size": 8.92500114440918,
+        "is_bold": false,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans"
+        ]
+      },
+      "hierarchy_level": 3,
+      "parent_id": "chunk_0009",
+      "children_ids": [],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This clause covers the terms for prepayment of the loan.",
+        "content_length": 203,
+        "word_count": 34
+      }
+    },
+    {
+      "id": "chunk_0013",
+      "content": "2.4 Late Payments: If Borrower fails to make any payment within [Number] days of its due date, Borrower will pay a late fee\nof [Late Fee Amount] or [Late Fee Percentage]% of the overdue amount, whichever is greater.",
+      "chunk_type": "clause",
+      "page_number": 0,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 541.9454345703125,
+        "width": 488.1366539001465,
+        "height": 9.970947265625
+      },
+      "formatting": {
+        "avg_font_size": 8.92500114440918,
+        "max_font_size": 8.92500114440918,
+        "min_font_size": 8.92500114440918,
+        "is_bold": false,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans"
+        ]
+      },
+      "hierarchy_level": 3,
+      "parent_id": "chunk_0009",
+      "children_ids": [],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This clause specifies the consequences and fees for late payments.",
+        "content_length": 215,
+        "word_count": 38
+      }
+    },
+    {
+      "id": "chunk_0014",
+      "content": "2.5 Acceleration: In the event of an uncured default, Lender may declare the entire unpaid principal and accrued interest\nimmediately due and payable.",
+      "chunk_type": "clause",
+      "page_number": 0,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 581.470458984375,
+        "width": 475.814998626709,
+        "height": 9.970947265625
+      },
+      "formatting": {
+        "avg_font_size": 8.92500114440918,
+        "max_font_size": 8.92500114440918,
+        "min_font_size": 8.92500114440918,
+        "is_bold": false,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans"
+        ]
+      },
+      "hierarchy_level": 3,
+      "parent_id": "chunk_0009",
+      "children_ids": [],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This clause describes the lender's right to accelerate the loan upon default.",
+        "content_length": 150,
+        "word_count": 23
+      }
+    },
+    {
+      "id": "chunk_0015",
+      "content": "3. Use of Loan Proceeds",
+      "chunk_type": "header",
+      "page_number": 0,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 621.5993041992188,
+        "width": 177.70949935913086,
+        "height": 17.093017578125
+      },
+      "formatting": {
+        "avg_font_size": 15.30000114440918,
+        "max_font_size": 15.30000114440918,
+        "min_font_size": 15.30000114440918,
+        "is_bold": true,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans-Bold"
+        ]
+      },
+      "hierarchy_level": 1,
+      "parent_id": "chunk_0002",
+      "children_ids": [
+        "chunk_0016",
+        "chunk_0017"
+      ],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This is a section header introducing the permitted and prohibited uses of loan proceeds.",
+        "content_length": 23,
+        "word_count": 5
+      }
+    },
+    {
+      "id": "chunk_0016",
+      "content": "3.1 Purpose: Borrower shall use the Loan proceeds solely for [Purpose of the Loan], as detailed in Exhibit A attached hereto.",
+      "chunk_type": "clause",
+      "page_number": 0,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 647.7704467773438,
+        "width": 490.684383392334,
+        "height": 9.970947265625
+      },
+      "formatting": {
+        "avg_font_size": 8.92500114440918,
+        "max_font_size": 8.92500114440918,
+        "min_font_size": 8.92500114440918,
+        "is_bold": false,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans"
+        ]
+      },
+      "hierarchy_level": 3,
+      "parent_id": "chunk_0015",
+      "children_ids": [],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This clause defines the permitted use of the loan proceeds.",
+        "content_length": 125,
+        "word_count": 21
+      }
+    },
+    {
+      "id": "chunk_0017",
+      "content": "3.2 Prohibited Uses: Borrower shall not use the Loan proceeds for any illegal activities, speculative investments, or any other\npurposes not expressly permitted by this Agreement.",
+      "chunk_type": "clause",
+      "page_number": 0,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 671.9954833984375,
+        "width": 494.6112632751465,
+        "height": 9.970947265625
+      },
+      "formatting": {
+        "avg_font_size": 8.92500114440918,
+        "max_font_size": 8.92500114440918,
+        "min_font_size": 8.92500114440918,
+        "is_bold": false,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans"
+        ]
+      },
+      "hierarchy_level": 3,
+      "parent_id": "chunk_0015",
+      "children_ids": [],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This clause lists prohibited uses for the loan proceeds.",
+        "content_length": 179,
+        "word_count": 26
+      }
+    },
+    {
+      "id": "chunk_0018",
+      "content": "4. Representations and Warranties",
+      "chunk_type": "header",
+      "page_number": 0,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 712.1243286132812,
+        "width": 251.09597396850586,
+        "height": 17.093017578125
+      },
+      "formatting": {
+        "avg_font_size": 15.30000114440918,
+        "max_font_size": 15.30000114440918,
+        "min_font_size": 15.30000114440918,
+        "is_bold": true,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans-Bold"
+        ]
+      },
+      "hierarchy_level": 1,
+      "parent_id": "chunk_0002",
+      "children_ids": [
+        "chunk_0019"
+      ],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This is a section header introducing representations and warranties.",
+        "content_length": 33,
+        "word_count": 4
+      }
+    },
+    {
+      "id": "chunk_0019",
+      "content": "4.1 Borrower’s Representations: Borrower represents and warrants that: (a) It is duly organised, validly existing, and in good",
+      "chunk_type": "clause",
+      "page_number": 0,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 737.657958984375,
+        "width": 491.792293548584,
+        "height": 9.970947265625
+      },
+      "formatting": {
+        "avg_font_size": 8.92500114440918,
+        "max_font_size": 8.92500114440918,
+        "min_font_size": 8.92500114440918,
+        "is_bold": false,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans"
+        ]
+      },
+      "hierarchy_level": 3,
+      "parent_id": "chunk_0018",
+      "children_ids": [],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This is the beginning of a clause outlining the borrower's representations and warranties.",
+        "content_length": 126,
+        "word_count": 18
+      }
+    },
+    {
+      "id": "chunk_0020",
+      "content": "standing under the laws of [Jurisdiction]. (b) It has the power and authority to enter into and perform its obligations under this Agreement. (c) This Agreement constitutes a legal, valid, and binding obligation of Borrower, enforceable in accordance with its terms. (d) The execution, delivery, and performance of this Agreement by Borrower do not and will not violate any provision of its organisational documents, any applicable law, or any agreement or instrument to which it is a party. (e) All financial statements and information provided to Lender are true, correct, and complete in all material respects and fairly present the financial condition of Borrower as of their respective dates. (f) There are no actions, suits, or proceedings pending or, to Borrower’s knowledge, threatened against or affecting Borrower that could materially and adversely affect its ability to perform its obligations under this Agreement.",
+      "chunk_type": "clause",
+      "page_number": 1,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 79.1203842163086,
+        "width": 493.137020111084,
+        "height": 9.970901489257812
+      },
+      "formatting": {
+        "avg_font_size": 8.92500114440918,
+        "max_font_size": 8.92500114440918,
+        "min_font_size": 8.92500114440918,
+        "is_bold": false,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans"
+        ]
+      },
+      "hierarchy_level": 3,
+      "parent_id": null,
+      "children_ids": [],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This is a set of representations and warranties clauses, each labeled (b)-(f), forming a complete legal section.",
+        "content_length": 927,
+        "word_count": 142
+      }
+    },
+    {
+      "id": "chunk_0021",
+      "content": "5. Covenants",
+      "chunk_type": "header",
+      "page_number": 1,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 210.41183471679688,
+        "width": 95.22721481323242,
+        "height": 17.09295654296875
+      },
+      "formatting": {
+        "avg_font_size": 15.30000114440918,
+        "max_font_size": 15.30000114440918,
+        "min_font_size": 15.30000114440918,
+        "is_bold": true,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans-Bold"
+        ]
+      },
+      "hierarchy_level": 1,
+      "parent_id": null,
+      "children_ids": [
+        "chunk_0022",
+        "chunk_0023"
+      ],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This is a section header introducing the covenants section.",
+        "content_length": 12,
+        "word_count": 2
+      }
+    },
+    {
+      "id": "chunk_0022",
+      "content": "5.1 Affirmative Covenants: Borrower agrees to: (a) Maintain its corporate existence and comply with all applicable laws and regulations. (b) Use the Loan proceeds solely for the purposes set forth in Section 3.1 and Exhibit A. (c) Maintain adequate insurance coverage for its business and assets. (d) Provide Lender with financial statements, including balance sheets, income statements, and cash flow statements, within [Number] days of the end of each fiscal quarter and fiscal year. (e) Permit Lender or its representatives to inspect Borrower’s books and records upon reasonable notice and during regular business hours. (f) Promptly notify Lender of any Event of Default or any event that could reasonably be expected to become an Event of Default.",
+      "chunk_type": "clause",
+      "page_number": 1,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 251.88290405273438,
+        "width": 486.20421981811523,
+        "height": 9.97088623046875
+      },
+      "formatting": {
+        "avg_font_size": 8.92500114440918,
+        "max_font_size": 8.92500114440918,
+        "min_font_size": 8.92500114440918,
+        "is_bold": false,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans"
+        ]
+      },
+      "hierarchy_level": 3,
+      "parent_id": "chunk_0021",
+      "children_ids": [],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This is a complete affirmative covenants clause, listing the borrower's obligations.",
+        "content_length": 753,
+        "word_count": 117
+      }
+    },
+    {
+      "id": "chunk_0023",
+      "content": "5.2 Negative Covenants: Borrower agrees not to: (a) Incur any additional indebtedness, except for trade credit incurred in the ordinary course of business and other indebtedness consented to by Lender in writing. (b) Create, assume, or permit to exist any lien or security interest on any of its assets, except for liens in favour of Lender and other liens consented to by Lender in writing. (c) Make any material changes to its business operations or organisational structure without Lender’s prior written consent. (d) Merge with or into, or consolidate with, any other entity, or sell, lease, or otherwise dispose of all or substantially all of its assets without Lender’s prior written consent.",
+      "chunk_type": "clause",
+      "page_number": 1,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 381.9329528808594,
+        "width": 495.627254486084,
+        "height": 9.97088623046875
+      },
+      "formatting": {
+        "avg_font_size": 8.92500114440918,
+        "max_font_size": 8.92500114440918,
+        "min_font_size": 8.92500114440918,
+        "is_bold": false,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans"
+        ]
+      },
+      "hierarchy_level": 3,
+      "parent_id": "chunk_0021",
+      "children_ids": [],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This is a complete negative covenants clause, listing restrictions on the borrower.",
+        "content_length": 698,
+        "word_count": 112
+      }
+    },
+    {
+      "id": "chunk_0024",
+      "content": "6. Events of Default",
+      "chunk_type": "header",
+      "page_number": 1,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 452.6617736816406,
+        "width": 141.9840202331543,
+        "height": 17.09295654296875
+      },
+      "formatting": {
+        "avg_font_size": 15.30000114440918,
+        "max_font_size": 15.30000114440918,
+        "min_font_size": 15.30000114440918,
+        "is_bold": true,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans-Bold"
+        ]
+      },
+      "hierarchy_level": 1,
+      "parent_id": null,
+      "children_ids": [
+        "chunk_0025",
+        "chunk_0026"
+      ],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This is a section header introducing the events of default section.",
+        "content_length": 20,
+        "word_count": 4
+      }
+    },
+    {
+      "id": "chunk_0025",
+      "content": "6.1 Definition: An \"Event of Default\" occurs if: (a) Borrower fails to make any payment when due under this Agreement. (b) Borrower breaches any representation, warranty, or covenant contained in this Agreement and such breach is not cured within [Number] days after notice from Lender. (c) Borrower becomes insolvent, files for bankruptcy, or makes a general assignment for the benefit of creditors. (d) Any judgment or order for the payment of money in excess of [Threshold Amount] is rendered against Borrower and remains unsatisfied or unstayed for a period of [Number] days. (e) Any material adverse change occurs in Borrower’s financial condition, operations, or business prospects.",
+      "chunk_type": "clause",
+      "page_number": 1,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 478.8329162597656,
+        "width": 483.076473236084,
+        "height": 9.97088623046875
+      },
+      "formatting": {
+        "avg_font_size": 8.92500114440918,
+        "max_font_size": 8.92500114440918,
+        "min_font_size": 8.92500114440918,
+        "is_bold": false,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans"
+        ]
+      },
+      "hierarchy_level": 3,
+      "parent_id": "chunk_0024",
+      "children_ids": [],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This is a complete clause defining what constitutes an Event of Default.",
+        "content_length": 688,
+        "word_count": 106
+      }
+    },
+    {
+      "id": "chunk_0026",
+      "content": "6.2 Remedies: Upon the occurrence of an Event of Default, Lender may: (a) Declare the entire unpaid principal and accrued interest immediately due and payable. (b) Terminate any commitments to lend additional funds to Borrower. (c) Exercise all rights and remedies available under applicable law, including the right to foreclose on any collateral securing the Loan. (d) Offset any amounts Borrower owes to Lender against any amounts Lender owes to Borrower.",
+      "chunk_type": "clause",
+      "page_number": 1,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 578.282958984375,
+        "width": 491.16479110717773,
+        "height": 9.970947265625
+      },
+      "formatting": {
+        "avg_font_size": 8.92500114440918,
+        "max_font_size": 8.92500114440918,
+        "min_font_size": 8.92500114440918,
+        "is_bold": false,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans"
+        ]
+      },
+      "hierarchy_level": 3,
+      "parent_id": "chunk_0024",
+      "children_ids": [],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This is a complete remedies clause, listing the lender's rights upon default.",
+        "content_length": 458,
+        "word_count": 71
+      }
+    },
+    {
+      "id": "chunk_0027",
+      "content": "7. Liability",
+      "chunk_type": "header",
+      "page_number": 1,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 649.0118408203125,
+        "width": 74.83231735229492,
+        "height": 17.093017578125
+      },
+      "formatting": {
+        "avg_font_size": 15.30000114440918,
+        "max_font_size": 15.30000114440918,
+        "min_font_size": 15.30000114440918,
+        "is_bold": true,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans-Bold"
+        ]
+      },
+      "hierarchy_level": 1,
+      "parent_id": null,
+      "children_ids": [
+        "chunk_0028"
+      ],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This is a section header introducing the liability section.",
+        "content_length": 12,
+        "word_count": 2
+      }
+    },
+    {
+      "id": "chunk_0028",
+      "content": "7.1 Indemnification: Borrower agrees to indemnify, defend, and hold Lender and its officers, directors, employees, agents, and affiliates harmless from and against any and all claims, liabilities, damages, losses, costs, and expenses (including reasonable attorneys’ fees) arising out of or related to: (a) Borrower’s breach of any representation, warranty, or covenant contained in this Agreement. (b) Borrower’s use of the Loan proceeds. (c) Any negligence or wilful misconduct by Borrower or its officers, directors, employees, or agents.",
+      "chunk_type": "clause",
+      "page_number": 1,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 720.4454345703125,
+        "width": 486.33373641967773,
+        "height": 9.970947265625
+      },
+      "formatting": {
+        "avg_font_size": 8.92500114440918,
+        "max_font_size": 8.92500114440918,
+        "min_font_size": 8.92500114440918,
+        "is_bold": false,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans"
+        ]
+      },
+      "hierarchy_level": 3,
+      "parent_id": "chunk_0027",
+      "children_ids": [],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This is a complete indemnification clause, detailing the borrower's obligations to indemnify the lender.",
+        "content_length": 541,
+        "word_count": 77
+      }
+    },
+    {
+      "id": "chunk_0029",
+      "content": "7.2 Limitation of Liability: Lender’s liability under this Agreement is limited to the amount of the Loan. In no event shall Lender\nbe liable for any indirect, incidental, consequential, special, or punitive damages, including loss of profits or business\nopportunities.",
+      "chunk_type": "clause",
+      "page_number": 2,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 79.1205062866211,
+        "width": 495.3085289001465,
+        "height": 9.970901489257812
+      },
+      "formatting": {
+        "avg_font_size": 8.92500114440918,
+        "max_font_size": 8.92500114440918,
+        "min_font_size": 8.92500114440918,
+        "is_bold": false,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans"
+        ]
+      },
+      "hierarchy_level": 3,
+      "parent_id": null,
+      "children_ids": [],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This is a complete limitation of liability clause, specifying the extent of the lender's liability and exclusions.",
+        "content_length": 269,
+        "word_count": 40
+      }
+    },
+    {
+      "id": "chunk_0030",
+      "content": "8. Data Privacy",
+      "chunk_type": "header",
+      "page_number": 2,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 134.54934692382812,
+        "width": 108.85952377319336,
+        "height": 17.09295654296875
+      },
+      "formatting": {
+        "avg_font_size": 15.30000114440918,
+        "max_font_size": 15.30000114440918,
+        "min_font_size": 15.30000114440918,
+        "is_bold": true,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans-Bold"
+        ]
+      },
+      "hierarchy_level": 1,
+      "parent_id": null,
+      "children_ids": [
+        "chunk_0031",
+        "chunk_0032",
+        "chunk_0033"
+      ],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This is a section header introducing the topic of data privacy.",
+        "content_length": 15,
+        "word_count": 3
+      }
+    },
+    {
+      "id": "chunk_0031",
+      "content": "8.1 Compliance: The Parties agree to comply with all applicable data privacy laws and regulations, including but not limited\nto the General Data Protection Regulation (GDPR) and relevant data protection laws in New York, Delaware, and England &\nWales.",
+      "chunk_type": "clause",
+      "page_number": 2,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 160.72048950195312,
+        "width": 486.024959564209,
+        "height": 9.97088623046875
+      },
+      "formatting": {
+        "avg_font_size": 8.92500114440918,
+        "max_font_size": 8.92500114440918,
+        "min_font_size": 8.92500114440918,
+        "is_bold": false,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans"
+        ]
+      },
+      "hierarchy_level": 3,
+      "parent_id": "chunk_0030",
+      "children_ids": [],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This is a complete clause regarding compliance with data privacy laws.",
+        "content_length": 251,
+        "word_count": 39
+      }
+    },
+    {
+      "id": "chunk_0032",
+      "content": "8.2 Confidentiality: Both Parties agree to keep all non-public information received from the other Party confidential and to use\nsuch information only for purposes related to this Agreement. Confidential information does not include information that: (a)\nIs or becomes publicly available through no breach of this Agreement. (b) Is received from a third party without breach of any\nobligation of confidentiality. (c) Is independently developed by the receiving Party without use of or reference to the\ndisclosing Party’s confidential information.",
+      "chunk_type": "clause",
+      "page_number": 2,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 245.50808715820312,
+        "width": 494.1132164001465,
+        "height": 9.97088623046875
+      },
+      "formatting": {
+        "avg_font_size": 8.92500114440918,
+        "max_font_size": 8.92500114440918,
+        "min_font_size": 8.92500114440918,
+        "is_bold": false,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans"
+        ]
+      },
+      "hierarchy_level": 3,
+      "parent_id": "chunk_0030",
+      "children_ids": [],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This is a complete confidentiality clause, including exceptions to what is considered confidential information.",
+        "content_length": 546,
+        "word_count": 80
+      }
+    },
+    {
+      "id": "chunk_0033",
+      "content": "8.3 Data Protection: Each Party shall implement appropriate technical and organisational measures to protect personal data\nagainst unauthorised or unlawful processing and against accidental loss, destruction, or damage. Each Party shall promptly\nnotify the other of any data breaches involving the other Party’s personal data.",
+      "chunk_type": "clause",
+      "page_number": 2,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 299.6955871582031,
+        "width": 490.66674423217773,
+        "height": 9.97088623046875
+      },
+      "formatting": {
+        "avg_font_size": 8.92500114440918,
+        "max_font_size": 8.92500114440918,
+        "min_font_size": 8.92500114440918,
+        "is_bold": false,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans"
+        ]
+      },
+      "hierarchy_level": 3,
+      "parent_id": "chunk_0030",
+      "children_ids": [],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This is a complete clause detailing data protection obligations and breach notification requirements.",
+        "content_length": 326,
+        "word_count": 45
+      }
+    },
+    {
+      "id": "chunk_0034",
+      "content": "9. Governing Law and Dispute Resolution",
+      "chunk_type": "header",
+      "page_number": 2,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 355.7618713378906,
+        "width": 302.664608001709,
+        "height": 17.09295654296875
+      },
+      "formatting": {
+        "avg_font_size": 15.30000114440918,
+        "max_font_size": 15.30000114440918,
+        "min_font_size": 15.30000114440918,
+        "is_bold": true,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans-Bold"
+        ]
+      },
+      "hierarchy_level": 1,
+      "parent_id": null,
+      "children_ids": [
+        "chunk_0035",
+        "chunk_0036"
+      ],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This is a section header introducing the topics of governing law and dispute resolution.",
+        "content_length": 39,
+        "word_count": 6
+      }
+    },
+    {
+      "id": "chunk_0035",
+      "content": "9.1 Governing Law: This Agreement shall be governed by and construed in accordance with the laws of [New\nYork/Delaware/England & Wales], without regard to its conflict of laws principles.",
+      "chunk_type": "clause",
+      "page_number": 2,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 381.2955627441406,
+        "width": 432.95302963256836,
+        "height": 9.97088623046875
+      },
+      "formatting": {
+        "avg_font_size": 8.92500114440918,
+        "max_font_size": 8.92500114440918,
+        "min_font_size": 8.92500114440918,
+        "is_bold": false,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans"
+        ]
+      },
+      "hierarchy_level": 3,
+      "parent_id": "chunk_0034",
+      "children_ids": [],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This is a complete clause specifying the governing law for the agreement.",
+        "content_length": 187,
+        "word_count": 29
+      }
+    },
+    {
+      "id": "chunk_0036",
+      "content": "9.2 Dispute Resolution: Any dispute arising out of or in connection with this Agreement shall be resolved through\n[negotiation/mediation/arbitration] in [Jurisdiction]. If the dispute cannot be resolved through\n[negotiation/mediation/arbitration], the Parties agree to submit to the exclusive jurisdiction of the courts of [New\nYork/Delaware/England & Wales].",
+      "chunk_type": "clause",
+      "page_number": 2,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 420.8205871582031,
+        "width": 445.03567123413086,
+        "height": 9.97088623046875
+      },
+      "formatting": {
+        "avg_font_size": 8.92500114440918,
+        "max_font_size": 8.92500114440918,
+        "min_font_size": 8.92500114440918,
+        "is_bold": false,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans"
+        ]
+      },
+      "hierarchy_level": 3,
+      "parent_id": "chunk_0034",
+      "children_ids": [],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This is a complete dispute resolution clause, outlining the process and jurisdiction for resolving disputes.",
+        "content_length": 359,
+        "word_count": 46
+      }
+    },
+    {
+      "id": "chunk_0037",
+      "content": "10. Miscellaneous",
+      "chunk_type": "header",
+      "page_number": 2,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 491.5494689941406,
+        "width": 130.1112174987793,
+        "height": 17.09295654296875
+      },
+      "formatting": {
+        "avg_font_size": 15.30000114440918,
+        "max_font_size": 15.30000114440918,
+        "min_font_size": 15.30000114440918,
+        "is_bold": true,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans-Bold"
+        ]
+      },
+      "hierarchy_level": 1,
+      "parent_id": null,
+      "children_ids": [
+        "chunk_0038",
+        "chunk_0039",
+        "chunk_0040",
+        "chunk_0041",
+        "chunk_0042"
+      ],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This is a section header introducing miscellaneous provisions.",
+        "content_length": 17,
+        "word_count": 2
+      }
+    },
+    {
+      "id": "chunk_0038",
+      "content": "10.1 Entire Agreement: This Agreement constitutes the entire agreement between the Parties and supersedes all prior\nagreements or understandings, whether written or oral, relating to the subject matter of this Agreement.",
+      "chunk_type": "clause",
+      "page_number": 2,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 532.383056640625,
+        "width": 406.297176361084,
+        "height": 9.970947265625
+      },
+      "formatting": {
+        "avg_font_size": 8.92500114440918,
+        "max_font_size": 8.92500114440918,
+        "min_font_size": 8.92500114440918,
+        "is_bold": false,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans"
+        ]
+      },
+      "hierarchy_level": 3,
+      "parent_id": "chunk_0037",
+      "children_ids": [],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This is a complete entire agreement clause, stating the agreement's integration.",
+        "content_length": 220,
+        "word_count": 31
+      }
+    },
+    {
+      "id": "chunk_0039",
+      "content": "10.2 Amendments: Any amendments to this Agreement must be in writing and signed by both Parties. No waiver of any term\nor condition of this Agreement shall be effective unless in writing and signed by the Party against whom enforcement is\nsought.",
+      "chunk_type": "clause",
+      "page_number": 2,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 556.6080322265625,
+        "width": 492.13097763061523,
+        "height": 9.970947265625
+      },
+      "formatting": {
+        "avg_font_size": 8.92500114440918,
+        "max_font_size": 8.92500114440918,
+        "min_font_size": 8.92500114440918,
+        "is_bold": false,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans"
+        ]
+      },
+      "hierarchy_level": 3,
+      "parent_id": "chunk_0037",
+      "children_ids": [],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This is a complete clause regarding amendments and waivers, specifying requirements for validity.",
+        "content_length": 246,
+        "word_count": 42
+      }
+    },
+    {
+      "id": "chunk_0040",
+      "content": "10.3 Severability: If any provision of this Agreement is found to be invalid or unenforceable, the remaining provisions shall\ncontinue in full force and effect. The Parties agree to negotiate in good faith to replace any invalid or unenforceable provision\nwith a valid and enforceable provision that achieves the intended economic effect.",
+      "chunk_type": "clause",
+      "page_number": 2,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 610.7955322265625,
+        "width": 481.233699798584,
+        "height": 9.970947265625
+      },
+      "formatting": {
+        "avg_font_size": 8.92500114440918,
+        "max_font_size": 8.92500114440918,
+        "min_font_size": 8.92500114440918,
+        "is_bold": false,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans"
+        ]
+      },
+      "hierarchy_level": 3,
+      "parent_id": "chunk_0037",
+      "children_ids": [],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This is a complete severability clause, addressing the effect of invalid provisions and the parties' obligations.",
+        "content_length": 338,
+        "word_count": 52
+      }
+    },
+    {
+      "id": "chunk_0041",
+      "content": "10.4 Notices: All notices required or permitted under this Agreement shall be in writing and sent to the addresses specified\nabove. Notices shall be deemed given when delivered personally, sent by certified or registered mail (return receipt\nrequested), or delivered by a recognised courier service.",
+      "chunk_type": "clause",
+      "page_number": 2,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 664.9830322265625,
+        "width": 483.71398544311523,
+        "height": 9.970947265625
+      },
+      "formatting": {
+        "avg_font_size": 8.92500114440918,
+        "max_font_size": 8.92500114440918,
+        "min_font_size": 8.92500114440918,
+        "is_bold": false,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans"
+        ]
+      },
+      "hierarchy_level": 3,
+      "parent_id": "chunk_0037",
+      "children_ids": [],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This is a complete notices clause, specifying the requirements and methods for delivering notices.",
+        "content_length": 299,
+        "word_count": 45
+      }
+    },
+    {
+      "id": "chunk_0042",
+      "content": "10.5 Assignment: Borrower may not assign or transfer any of its rights or obligations under this Agreement without Lender’s\nprior written consent. Lender may assign its rights and obligations under this Agreement without Borrower’s consent.",
+      "chunk_type": "clause",
+      "page_number": 2,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 719.8079833984375,
+        "width": 488.32592391967773,
+        "height": 9.970947265625
+      },
+      "formatting": {
+        "avg_font_size": 8.92500114440918,
+        "max_font_size": 8.92500114440918,
+        "min_font_size": 8.92500114440918,
+        "is_bold": false,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans"
+        ]
+      },
+      "hierarchy_level": 3,
+      "parent_id": "chunk_0037",
+      "children_ids": [],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This is a complete assignment clause, detailing the parties' rights to assign or transfer obligations.",
+        "content_length": 240,
+        "word_count": 35
+      }
+    },
+    {
+      "id": "chunk_0043",
+      "content": "10.6 Successors and Assigns: This Agreement shall be binding upon and inure to the benefit of the Parties and their\nrespective successors and permitted assigns.",
+      "chunk_type": "clause",
+      "page_number": 3,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 79.1202621459961,
+        "width": 459.27981185913086,
+        "height": 9.970901489257812
+      },
+      "formatting": {
+        "avg_font_size": 8.92500114440918,
+        "max_font_size": 8.92500114440918,
+        "min_font_size": 8.92500114440918,
+        "is_bold": false,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans"
+        ]
+      },
+      "hierarchy_level": 3,
+      "parent_id": null,
+      "children_ids": [],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This is a complete legal clause regarding the binding effect of the agreement on successors and assigns.",
+        "content_length": 160,
+        "word_count": 25
+      }
+    },
+    {
+      "id": "chunk_0044",
+      "content": "10.7 Counterparts: This Agreement may be executed in counterparts, each of which shall be deemed an original and all of\nwhich together shall constitute one and the same instrument.",
+      "chunk_type": "clause",
+      "page_number": 3,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 118.6454086303711,
+        "width": 483.076473236084,
+        "height": 9.970893859863281
+      },
+      "formatting": {
+        "avg_font_size": 8.92500114440918,
+        "max_font_size": 8.92500114440918,
+        "min_font_size": 8.92500114440918,
+        "is_bold": false,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans"
+        ]
+      },
+      "hierarchy_level": 3,
+      "parent_id": null,
+      "children_ids": [],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This is a full clause about the execution of the agreement in counterparts.",
+        "content_length": 180,
+        "word_count": 29
+      }
+    },
+    {
+      "id": "chunk_0045",
+      "content": "10.8 No Third-Party Beneficiaries: This Agreement is for the sole benefit of the Parties and their respective successors and\npermitted assigns and does not confer any rights or remedies upon any other person or entity.",
+      "chunk_type": "clause",
+      "page_number": 3,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 157.53286743164062,
+        "width": 485.83568954467773,
+        "height": 9.97088623046875
+      },
+      "formatting": {
+        "avg_font_size": 8.92500114440918,
+        "max_font_size": 8.92500114440918,
+        "min_font_size": 8.92500114440918,
+        "is_bold": false,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans"
+        ]
+      },
+      "hierarchy_level": 3,
+      "parent_id": null,
+      "children_ids": [],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This is a complete clause specifying the lack of third-party beneficiary rights.",
+        "content_length": 218,
+        "word_count": 35
+      }
+    },
+    {
+      "id": "chunk_0046",
+      "content": "10.9 Force Majeure: Neither Party shall be liable for any delay or failure to perform its obligations under this Agreement due\nto causes beyond its reasonable control, including acts of God, natural disasters, war, terrorism, labor disputes, or\ngovernmental actions. The affected Party shall promptly notify the other Party of the occurrence of a force majeure event and\nshall use reasonable efforts to resume performance as soon as practicable.",
+      "chunk_type": "clause",
+      "page_number": 3,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 197.05776977539062,
+        "width": 488.654598236084,
+        "height": 9.97088623046875
+      },
+      "formatting": {
+        "avg_font_size": 8.92500114440918,
+        "max_font_size": 8.92500114440918,
+        "min_font_size": 8.92500114440918,
+        "is_bold": false,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans"
+        ]
+      },
+      "hierarchy_level": 3,
+      "parent_id": null,
+      "children_ids": [],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This is a full force majeure clause, including obligations and notification requirements.",
+        "content_length": 445,
+        "word_count": 69
+      }
+    },
+    {
+      "id": "chunk_0047",
+      "content": "IN WITNESS WHEREOF, the Parties have executed this Agreement as of the Effective Date.",
+      "chunk_type": "paragraph",
+      "page_number": 3,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 266.5453186035156,
+        "width": 366.4121971130371,
+        "height": 9.97088623046875
+      },
+      "formatting": {
+        "avg_font_size": 8.92500114440918,
+        "max_font_size": 8.92500114440918,
+        "min_font_size": 8.92500114440918,
+        "is_bold": false,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans"
+        ]
+      },
+      "hierarchy_level": 3,
+      "parent_id": null,
+      "children_ids": [],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This is a standard concluding paragraph before the signature block, indicating execution of the agreement.",
+        "content_length": 86,
+        "word_count": 14
+      }
+    },
+    {
+      "id": "chunk_0048",
+      "content": "Lender:\n[Name] [Title] [Company Name]\nBorrower:\n[Name] [Title] [Company Name]",
+      "chunk_type": "signature_block",
+      "page_number": 3,
+      "position": {
+        "x": 45.000003814697266,
+        "y": 314.9955139160156,
+        "width": 124.6513786315918,
+        "height": 9.97088623046875
+      },
+      "formatting": {
+        "avg_font_size": 8.92500114440918,
+        "max_font_size": 8.92500114440918,
+        "min_font_size": 8.92500114440918,
+        "is_bold": false,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans"
+        ]
+      },
+      "hierarchy_level": 3,
+      "parent_id": null,
+      "children_ids": [],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This section provides signature lines for the lender and borrower, which is standard for execution of agreements.",
+        "content_length": 77,
+        "word_count": 10
+      }
+    },
+    {
+      "id": "chunk_0049",
+      "content": "Juro Online Limited\nBusiness Loan Agreement template\nx\nx",
+      "chunk_type": "header",
+      "page_number": 3,
+      "position": {
+        "x": 294.26251220703125,
+        "y": 394.0453186035156,
+        "width": 151.42617797851562,
+        "height": 9.97088623046875
+      },
+      "formatting": {
+        "avg_font_size": 8.92500114440918,
+        "max_font_size": 8.92500114440918,
+        "min_font_size": 8.92500114440918,
+        "is_bold": true,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans-Bold"
+        ]
+      },
+      "hierarchy_level": 1,
+      "parent_id": null,
+      "children_ids": [
+        "chunk_0050"
+      ],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This appears to be a document header or template identifier, including the company name and document type.",
+        "content_length": 56,
+        "word_count": 9
+      }
+    },
+    {
+      "id": "chunk_0050",
+      "content": "Signatory: [empty member name]\nSignatory: [empty member name]\nEmail of signatory: [empty member email]\nEmail of signatory: [empty member email]\nTimestamp: [empty signing timestamp]\nTimestamp: [empty signing timestamp]",
+      "chunk_type": "table",
+      "page_number": 3,
+      "position": {
+        "x": 46.91250228881836,
+        "y": 515.56640625,
+        "width": 121.60232925415039,
+        "height": 7.1220703125
+      },
+      "formatting": {
+        "avg_font_size": 6.375000476837158,
+        "max_font_size": 6.375000476837158,
+        "min_font_size": 6.375000476837158,
+        "is_bold": false,
+        "is_italic": false,
+        "font_families": [
+          "LiberationSans"
+        ]
+      },
+      "hierarchy_level": 3,
+      "parent_id": "chunk_0049",
+      "children_ids": [],
+      "metadata": {
+        "llm_generated": true,
+        "llm_reasoning": "This is structured information listing signatory names, emails, and timestamps, resembling a table of signature details.",
+        "content_length": 217,
+        "word_count": 28
+      }
+    }
+  ],
+  "hierarchy_tree": {
+    "roots": [
+      {
+        "id": "chunk_0000",
+        "content": "Like this template? Generate more in Juro’s intelligent contract editor - click here to get started ...",
+        "type": "paragraph",
+        "level": 3,
+        "children": []
+      },
+      {
+        "id": "chunk_0001",
+        "content": "Disclaimer: Our templates are for general information only. You should not rely on them, and Juro is...",
+        "type": "paragraph",
+        "level": 3,
+        "children": []
+      },
+      {
+        "id": "chunk_0002",
+        "content": "Business Loan Agreement Template",
+        "type": "header",
+        "level": 0,
+        "children": [
+          {
+            "id": "chunk_0003",
+            "content": "This Business Loan Agreement (\"Agreement\") is made and entered into as of [Date] (\"Effective Date\") ...",
+            "type": "paragraph",
+            "level": 3,
+            "children": []
+          },
+          {
+            "id": "chunk_0005",
+            "content": "as of [Date] (\"Effective Date\")",
+            "type": "date",
+            "level": 3,
+            "children": []
+          },
+          {
+            "id": "chunk_0004",
+            "content": "Lender: [Company Name] [Address] [City, State, ZIP Code] [Country]\nBorrower: [Company Name] [Address...",
+            "type": "contact_info",
+            "level": 3,
+            "children": []
+          },
+          {
+            "id": "chunk_0006",
+            "content": "1. Loan Amount and Disbursement",
+            "type": "header",
+            "level": 1,
+            "children": [
+              {
+                "id": "chunk_0007",
+                "content": "1.1 Loan Amount: Lender agrees to loan Borrower the principal sum of [Loan Amount] (\"Loan\").",
+                "type": "clause",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "chunk_0008",
+                "content": "1.2 Disbursement: The Loan will be disbursed to Borrower on [Disbursement Date] via [Payment Method]...",
+                "type": "clause",
+                "level": 3,
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "chunk_0009",
+            "content": "2. Interest Rate and Repayment",
+            "type": "header",
+            "level": 1,
+            "children": [
+              {
+                "id": "chunk_0010",
+                "content": "2.1 Interest Rate: The Loan will bear interest at an annual rate of [Interest Rate]%, calculated on ...",
+                "type": "clause",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "chunk_0011",
+                "content": "2.2 Repayment Schedule: Borrower will repay the Loan in [Number] instalments of [Instalment Amount] ...",
+                "type": "clause",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "chunk_0012",
+                "content": "2.3 Prepayment: Borrower may prepay the Loan, in whole or in part, at any time without penalty, prov...",
+                "type": "clause",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "chunk_0013",
+                "content": "2.4 Late Payments: If Borrower fails to make any payment within [Number] days of its due date, Borro...",
+                "type": "clause",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "chunk_0014",
+                "content": "2.5 Acceleration: In the event of an uncured default, Lender may declare the entire unpaid principal...",
+                "type": "clause",
+                "level": 3,
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "chunk_0015",
+            "content": "3. Use of Loan Proceeds",
+            "type": "header",
+            "level": 1,
+            "children": [
+              {
+                "id": "chunk_0016",
+                "content": "3.1 Purpose: Borrower shall use the Loan proceeds solely for [Purpose of the Loan], as detailed in E...",
+                "type": "clause",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "chunk_0017",
+                "content": "3.2 Prohibited Uses: Borrower shall not use the Loan proceeds for any illegal activities, speculativ...",
+                "type": "clause",
+                "level": 3,
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "chunk_0018",
+            "content": "4. Representations and Warranties",
+            "type": "header",
+            "level": 1,
+            "children": [
+              {
+                "id": "chunk_0019",
+                "content": "4.1 Borrower’s Representations: Borrower represents and warrants that: (a) It is duly organised, val...",
+                "type": "clause",
+                "level": 3,
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "chunk_0020",
+        "content": "standing under the laws of [Jurisdiction]. (b) It has the power and authority to enter into and perf...",
+        "type": "clause",
+        "level": 3,
+        "children": []
+      },
+      {
+        "id": "chunk_0021",
+        "content": "5. Covenants",
+        "type": "header",
+        "level": 1,
+        "children": [
+          {
+            "id": "chunk_0022",
+            "content": "5.1 Affirmative Covenants: Borrower agrees to: (a) Maintain its corporate existence and comply with ...",
+            "type": "clause",
+            "level": 3,
+            "children": []
+          },
+          {
+            "id": "chunk_0023",
+            "content": "5.2 Negative Covenants: Borrower agrees not to: (a) Incur any additional indebtedness, except for tr...",
+            "type": "clause",
+            "level": 3,
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "chunk_0024",
+        "content": "6. Events of Default",
+        "type": "header",
+        "level": 1,
+        "children": [
+          {
+            "id": "chunk_0025",
+            "content": "6.1 Definition: An \"Event of Default\" occurs if: (a) Borrower fails to make any payment when due und...",
+            "type": "clause",
+            "level": 3,
+            "children": []
+          },
+          {
+            "id": "chunk_0026",
+            "content": "6.2 Remedies: Upon the occurrence of an Event of Default, Lender may: (a) Declare the entire unpaid ...",
+            "type": "clause",
+            "level": 3,
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "chunk_0027",
+        "content": "7. Liability",
+        "type": "header",
+        "level": 1,
+        "children": [
+          {
+            "id": "chunk_0028",
+            "content": "7.1 Indemnification: Borrower agrees to indemnify, defend, and hold Lender and its officers, directo...",
+            "type": "clause",
+            "level": 3,
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "chunk_0029",
+        "content": "7.2 Limitation of Liability: Lender’s liability under this Agreement is limited to the amount of the...",
+        "type": "clause",
+        "level": 3,
+        "children": []
+      },
+      {
+        "id": "chunk_0030",
+        "content": "8. Data Privacy",
+        "type": "header",
+        "level": 1,
+        "children": [
+          {
+            "id": "chunk_0031",
+            "content": "8.1 Compliance: The Parties agree to comply with all applicable data privacy laws and regulations, i...",
+            "type": "clause",
+            "level": 3,
+            "children": []
+          },
+          {
+            "id": "chunk_0032",
+            "content": "8.2 Confidentiality: Both Parties agree to keep all non-public information received from the other P...",
+            "type": "clause",
+            "level": 3,
+            "children": []
+          },
+          {
+            "id": "chunk_0033",
+            "content": "8.3 Data Protection: Each Party shall implement appropriate technical and organisational measures to...",
+            "type": "clause",
+            "level": 3,
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "chunk_0034",
+        "content": "9. Governing Law and Dispute Resolution",
+        "type": "header",
+        "level": 1,
+        "children": [
+          {
+            "id": "chunk_0035",
+            "content": "9.1 Governing Law: This Agreement shall be governed by and construed in accordance with the laws of ...",
+            "type": "clause",
+            "level": 3,
+            "children": []
+          },
+          {
+            "id": "chunk_0036",
+            "content": "9.2 Dispute Resolution: Any dispute arising out of or in connection with this Agreement shall be res...",
+            "type": "clause",
+            "level": 3,
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "chunk_0037",
+        "content": "10. Miscellaneous",
+        "type": "header",
+        "level": 1,
+        "children": [
+          {
+            "id": "chunk_0038",
+            "content": "10.1 Entire Agreement: This Agreement constitutes the entire agreement between the Parties and super...",
+            "type": "clause",
+            "level": 3,
+            "children": []
+          },
+          {
+            "id": "chunk_0039",
+            "content": "10.2 Amendments: Any amendments to this Agreement must be in writing and signed by both Parties. No ...",
+            "type": "clause",
+            "level": 3,
+            "children": []
+          },
+          {
+            "id": "chunk_0040",
+            "content": "10.3 Severability: If any provision of this Agreement is found to be invalid or unenforceable, the r...",
+            "type": "clause",
+            "level": 3,
+            "children": []
+          },
+          {
+            "id": "chunk_0041",
+            "content": "10.4 Notices: All notices required or permitted under this Agreement shall be in writing and sent to...",
+            "type": "clause",
+            "level": 3,
+            "children": []
+          },
+          {
+            "id": "chunk_0042",
+            "content": "10.5 Assignment: Borrower may not assign or transfer any of its rights or obligations under this Agr...",
+            "type": "clause",
+            "level": 3,
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "chunk_0043",
+        "content": "10.6 Successors and Assigns: This Agreement shall be binding upon and inure to the benefit of the Pa...",
+        "type": "clause",
+        "level": 3,
+        "children": []
+      },
+      {
+        "id": "chunk_0044",
+        "content": "10.7 Counterparts: This Agreement may be executed in counterparts, each of which shall be deemed an ...",
+        "type": "clause",
+        "level": 3,
+        "children": []
+      },
+      {
+        "id": "chunk_0045",
+        "content": "10.8 No Third-Party Beneficiaries: This Agreement is for the sole benefit of the Parties and their r...",
+        "type": "clause",
+        "level": 3,
+        "children": []
+      },
+      {
+        "id": "chunk_0046",
+        "content": "10.9 Force Majeure: Neither Party shall be liable for any delay or failure to perform its obligation...",
+        "type": "clause",
+        "level": 3,
+        "children": []
+      },
+      {
+        "id": "chunk_0047",
+        "content": "IN WITNESS WHEREOF, the Parties have executed this Agreement as of the Effective Date.",
+        "type": "paragraph",
+        "level": 3,
+        "children": []
+      },
+      {
+        "id": "chunk_0048",
+        "content": "Lender:\n[Name] [Title] [Company Name]\nBorrower:\n[Name] [Title] [Company Name]",
+        "type": "signature_block",
+        "level": 3,
+        "children": []
+      },
+      {
+        "id": "chunk_0049",
+        "content": "Juro Online Limited\nBusiness Loan Agreement template\nx\nx",
+        "type": "header",
+        "level": 1,
+        "children": [
+          {
+            "id": "chunk_0050",
+            "content": "Signatory: [empty member name]\nSignatory: [empty member name]\nEmail of signatory: [empty member emai...",
+            "type": "table",
+            "level": 3,
+            "children": []
+          }
+        ]
+      }
+    ],
+    "total_chunks": 51,
+    "max_depth": 3
+  },
+  "metadata": {
+    "source_file": "runs\\run_9\\input\\tmp533zgjf_.pdf",
+    "total_chunks": 51,
+    "processing_timestamp": "2025-10-08 16:56:06.177476",
+    "edited_at": "2025-10-08T17:01:52.751093",
+    "edits_applied": 1
+  }
+}

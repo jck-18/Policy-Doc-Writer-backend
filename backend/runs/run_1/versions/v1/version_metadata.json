@@ -1,0 +1,104 @@
+{
+  "version": "v1",
+  "run_id": "run_1",
+  "timestamp": "2025-10-08T13:06:40.922889",
+  "edits_applied": 11,
+  "edit_suggestions": {
+    "edits": [
+      {
+        "action": "edit",
+        "chunk_id": "chunk_0003",
+        "old_content": "This Business Loan Agreement (\"Agreement\") is made and entered into as of [Date] (\"Effective Date\") by and between:\nLender: [Company Name] [Address] [City, State, ZIP Code] [Country]\nBorrower: [Compan...",
+        "new_content": "This Business Loan Agreement (\"Agreement\") is made and entered into as of 15 October 2025 (\"Effective Date\") by and between:\nLender: Crayon Finance Pty Ltd 45 Collins Street, Melbourne, VIC 3000, Australia\nBorrower: GreenTech Innovations Ltd 12 Kent Street, Sydney, NSW 2000, Australia",
+        "chunk_type": "paragraph",
+        "reasoning": "Updated the effective date, lender and borrower details as per user instructions."
+      },
+      {
+        "action": "edit",
+        "chunk_id": "chunk_0005",
+        "old_content": "1.1 Loan Amount: Lender agrees to loan Borrower the principal sum of [Loan Amount] (\"Loan\").\n1.2 Disbursement: The Loan will be disbursed to Borrower on [Disbursement Date] via [Payment Method].",
+        "new_content": "1.1 Loan Amount: Lender agrees to loan Borrower the principal sum of AUD 250,000 (\"Loan\").\n1.2 Disbursement: The Loan will be disbursed to Borrower on 20 October 2025 via bank transfer.",
+        "chunk_type": "clause",
+        "reasoning": "Updated the loan amount, disbursement date, and payment method as per user instructions."
+      },
+      {
+        "action": "edit",
+        "chunk_id": "chunk_0007",
+        "old_content": "2.1 Interest Rate: The Loan will bear interest at an annual rate of [Interest Rate]%, calculated on the basis of a 360-day year.\n2.2 Repayment Schedule: Borrower will repay the Loan in [Number] instal...",
+        "new_content": "2.1 Interest Rate: The Loan will bear interest at an annual rate of 8.75%, calculated on the basis of a 360-day year.\n2.2 Repayment Schedule: Borrower will repay the Loan in 12 equal monthly instalments of AUD 22,000, starting on 20 November 2025, with payments due on the 20th of each month.",
+        "chunk_type": "clause",
+        "reasoning": "Updated the interest rate, repayment schedule, and payment due date as per user instructions."
+      },
+      {
+        "action": "add",
+        "chunk_id": "chunk_0008a",
+        "old_content": null,
+        "new_content": "2.4 Early Settlement: If Borrower settles the Loan in full within six months, they receive a 2% discount on remaining interest.",
+        "chunk_type": "clause",
+        "reasoning": "Added a new clause about early settlement discount as per user instructions."
+      },
+      {
+        "action": "edit",
+        "chunk_id": "chunk_0009",
+        "old_content": "2.3 Prepayment: Borrower may prepay the Loan, in whole or in part, at any time without penalty, provided that any partial\nprepayments shall first be applied to accrued interest and then to the princip...",
+        "new_content": "2.3 Prepayment: Borrower may prepay the Loan, in whole or in part, at any time without penalty, provided that any partial\nprepayments shall first be applied to accrued interest and then to the principal. A 5-day grace period is provided for late payments, after which a 2% late fee will apply.",
+        "chunk_type": "clause",
+        "reasoning": "Updated the prepayment clause to include a grace period and late fee as per user instructions."
+      },
+      {
+        "action": "edit",
+        "chunk_id": "chunk_0012",
+        "old_content": "3.1 Purpose: Borrower shall use the Loan proceeds solely for [Purpose of the Loan], as detailed in Exhibit A attached hereto.\n3.2 Prohibited Uses: Borrower shall not use the Loan proceeds for any ille...",
+        "new_content": "3.1 Purpose: Borrower shall use the Loan proceeds solely for purchasing manufacturing equipment, as detailed in Exhibit A attached hereto.\n3.2 Prohibited Uses: Borrower shall not use the Loan proceeds for any illegal purpose. Borrower must provide quarterly financial statements within 30 days of each fiscal quarter.",
+        "chunk_type": "clause",
+        "reasoning": "Updated the purpose of the loan and added a requirement for quarterly financial statements as per user instructions."
+      },
+      {
+        "action": "edit",
+        "chunk_id": "chunk_0030",
+        "old_content": "9.1 Governing Law: This Agreement shall be governed by and construed in accordance with the laws of [New\nYork/Delaware/England & Wales], without regard to its conflict of laws principles.",
+        "new_content": "9.1 Governing Law: This Agreement shall be governed by and construed in accordance with the laws of New South Wales, without regard to its conflict of laws principles.",
+        "chunk_type": "clause",
+        "reasoning": "Updated the governing law as per user instructions."
+      },
+      {
+        "action": "edit",
+        "chunk_id": "chunk_0031",
+        "old_content": "9.2 Dispute Resolution: Any dispute arising out of or in connection with this Agreement shall be resolved through\n[negotiation/mediation/arbitration] in [Jurisdiction]. If the dispute cannot be resolv...",
+        "new_content": "9.2 Dispute Resolution: Any dispute arising out of or in connection with this Agreement shall be resolved through arbitration in Sydney. If the dispute cannot be resolved through arbitration, it shall be resolved through litigation in the courts of New South Wales.",
+        "chunk_type": "clause",
+        "reasoning": "Updated the dispute resolution method and jurisdiction as per user instructions."
+      },
+      {
+        "action": "delete",
+        "chunk_id": "chunk_0042",
+        "old_content": "10.9 Force Majeure: Neither Party shall be liable for any delay or failure to perform its obligations under this Agreement due\nto causes beyond its reasonable control, including acts of God, natural d...",
+        "new_content": null,
+        "chunk_type": "clause",
+        "reasoning": "Removed the Force Majeure clause as per user instructions."
+      },
+      {
+        "action": "edit",
+        "chunk_id": "chunk_0043",
+        "old_content": "Lender:\n[Name] [Title] [Company Name]\nBorrower:\n[Name] [Title] [Company Name]",
+        "new_content": "Lender:\nJohn Smith CFO Crayon Finance Pty Ltd\nBorrower:\nEmily Roberts Managing Director GreenTech Innovations Ltd",
+        "chunk_type": "signature_block",
+        "reasoning": "Updated the signatory details as per user instructions."
+      },
+      {
+        "action": "edit",
+        "chunk_id": "chunk_0046",
+        "old_content": "Signatory: [empty member name]\nSignatory: [empty member name]\nEmail of signatory: [empty member email]\nEmail of signatory: [empty member email]\nTimestamp: [empty signing timestamp]\nTimestamp: [empty s...",
+        "new_content": "Signatory: John Smith\nSignatory: Emily Roberts\nEmail of signatory: [empty member email]\nEmail of signatory: [empty member email]\nTimestamp: 15 October 2025\nTimestamp: 15 October 2025",
+        "chunk_type": "table",
+        "reasoning": "Updated the signatory names and timestamps as per user instructions."
+      }
+    ],
+    "summary": "The edits include updating the effective date, lender and borrower details, loan amount, disbursement date, payment method, interest rate, repayment schedule, prepayment clause, purpose of the loan, governing law, dispute resolution method, and signatory details. A new clause about early settlement discount was added, and the Force Majeure clause was removed."
+  },
+  "files_created": {
+    "full_chunks": "runs\\run_1\\versions\\v1\\chunks.json",
+    "stripped_chunks": "runs\\run_1\\versions\\v1\\chunks_stripped.json"
+  },
+  "instruction_md": "runs\\run_1\\instructions\\instruction_20251008_130552_v1_text.md"
+}
